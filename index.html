@@ -1,0 +1,347 @@
+Narito ang kumpletong index.html code para sa iyong My Favorite Place | Boracay website—kumpleto na ito sa HTML at CSS (<style>) at ginamit ko na rin ang eksaktong kulay (#087e91 at #f5fbfc) at estilo mula sa dati mong code para ma-copy-paste mo na agad sa GitHub!
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favorite Place | Boracay</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5fbfc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background: #087e91;
+      color: white;
+      padding: 18px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.95rem;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(rgba(8, 126, 145, 0.72), rgba(5, 82, 95, 0.8)),
+        url('https://unsplash.com') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 25px;
+      font-size: 1.1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff9f1c;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e0860b;
+    }
+
+    /* SECTIONS */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #087e91;
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      color: #555;
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      align-items: center;
+    }
+
+    .about-grid img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-text h3 {
+      color: #087e91;
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+    }
+
+    .about-text p {
+      margin-bottom: 12px;
+    }
+
+    /* CARDS (SPOTS & ACTIVITIES) */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-body h3 {
+      color: #087e91;
+      margin-bottom: 8px;
+    }
+
+    /* TIPS BOX */
+    .tips-box {
+      background: #e3f4f7;
+      border-left: 5px solid #087e91;
+      padding: 25px;
+      border-radius: 8px;
+    }
+
+    .tips-box ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    .tips-box li {
+      margin-bottom: 8px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #087e91;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">Boracay Island</div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#spots">Top Spots</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#tips">Travel Tips</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <div class="hero" id="home">
+    <h1>Welcome to Boracay</h1>
+    <p>Discover powdery white sand beaches, crystal-clear turquoise waters, and breathtaking sunsets in my favorite island paradise in the Philippines.</p>
+    <a href="#spots" class="btn">Explore Boracay</a>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>Why Boracay is My Favorite Place</h2>
+    <p class="section-subtitle">Located in Malay, Aklan, Boracay is world-famous for its relaxing tropical vibe and stunning coastline.</p>
+    <div class="about-grid">
+      <img src="https://unsplash.com" alt="Boracay Beach View">
+      <div class="about-text">
+        <h3>A Tropical Paradise Like No Other</h3>
+        <p>Boracay holds a special place in my heart because of its fine white sand that stays cool even under the midday sun and its peaceful ocean breeze.</p>
+        <p>Whether you want a quiet morning walk along the shore, exciting water adventures, or a vibrant sunset view by the water, Boracay offers an unforgettable experience for every traveler.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOP SPOTS SECTION -->
+  <section id="spots">
+    <h2>Must-Visit Spots in Boracay</h2>
+    <p class="section-subtitle">Here are the most iconic destinations you should never miss on the island.</p>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://unsplash.com" alt="White Beach">
+        <div class="card-body">
+          <h3>White Beach</h3>
+          <p>The famous 4-kilometer stretch divided into Stations 1, 2, and 3, known for its silky white sand, restaurants, and sunset views.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://unsplash.com" alt="Puka Shell Beach">
+        <div class="card-body">
+          <h3>Puka Shell Beach</h3>
+          <p>A quieter, more natural beach on the northern tip of the island famous for crushed puka shells and clear blue waves.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://unsplash.com" alt="Willy's Rock">
+        <div class="card-body">
+          <h3>Willy's Rock</h3>
+          <p>Boracay's most photographed volcanic rock formation in Station 1 featuring a grotto of the Blessed Virgin Mary.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES SECTION -->
+  <section id="activities">
+    <h2>Fun Things to Do</h2>
+    <p class="section-subtitle">Make the most out of your island getaway with these popular Boracay experiences.</p>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://unsplash.com" alt="Paraw Sailing">
+        <div class="card-body">
+          <h3>Sunset Paraw Sailing</h3>
+          <p>Glide across the calm waters on a traditional outrigger sailboat while watching the sky turn golden orange at dusk.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://unsplash.com" alt="Island Hopping">
+        <div class="card-body">
+          <h3>Island Hopping & Snorkeling</h3>
+          <p>Explore nearby coves like Crystal Cove and Crocodile Island to swim alongside colorful coral reefs and tropical fish.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://unsplash.com" alt="Water Sports">
+        <div class="card-body">
+          <h3>Paddleboarding & Kayaking</h3>
+          <p>Enjoy calm morning waters by renting a crystal kayak or stand-up paddleboard right along White Beach.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAVEL TIPS SECTION -->
+  <section id="tips">
+    <h2>Quick Travel Tips</h2>
+    <div class="tips-box">
+      <ul>
+        <li><strong>Best Time to Visit:</strong> November to May (Amihan season) offers sunny skies, calm waters, and cool breezes.</li>
+        <li><strong>Keep the Island Clean:</strong> Follow local eco-guidelines—avoid littering, smoking, or drinking alcohol directly on the beach.</li>
+        <li><strong>Getting Around:</strong> Use eco-friendly e-trikes to travel conveniently between Stations 1, 2, 3, and Puka Beach.</li>
+        <li><strong>Essentials:</strong> Bring reef-safe sunscreen, sunglasses, waterproof phone pouches, and light beachwear.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>My Favorite Place: Boracay Island | Created by Raiza Briones</p>
+  </footer>
+
+</body>
+</html>
+Use code with caution.
+
+Paano ito ilalagay agad sa GitHub at makukuha ang link:
+
+1. I-tap ang Copy code button sa kanang itaas ng code box sa itaas.
+2. Bumalik sa GitHub (Chrome) kung saan bukas ang Create new file (boracay-website).
+3. Siguraduhing index.html (maliit na i) ang nakalagay sa filename box.
+4. I-tap ang Enter file contents here at piliin ang Paste.
+5. I-tap ang berdeng Commit changes... button, tapos i-tap ulit ang Commit changes sa pop-up.
+6. Pagbalik mo sa main page ng repository (kung saan nakikita na ang index.html), i-tap ang Share icon (kahon na may pataas na arrow sa kaliwang itaas ng Chrome) at piliin ang Copy—iyan na ang link na ipapasa mo kay sir!
+Na-copy-paste at na-Commit changes mo na ba sa GitHub? Sabihin mo lang kung gusto mo rin ituro ko kung paano i-on ang GitHub Pages para may live website link ka ring maipapasa!
